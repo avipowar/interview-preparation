@@ -1,37 +1,37 @@
-### Q7. What is SSR (Server Side Generation.) in Next.js?
+### Q9 What is ISR in Next.js?
 
-Suppose we have a website and we want to show product details to the user.
+Suppose we have an e-commerce website with a product details page.
 
-Without Server-Side Rendering, the browser may need to download JavaScript, fetch data, and generate HTML.
+This page shows the product name, price, and image.
 
-This process can take time, and users may have to wait to see the product details.
+First, let's understand Static and Dynamic Rendering.
 
-Next.js provides SSR to solve this problem.
+In Dynamic Rendering, Next.js creates the page when a user makes a request. The server has to prepare the page for each request.
 
-With SSR, we fetch data from the database on the server, generate HTML, and send ready HTML to the browser.
+In Static Rendering, Next.js creates the page at build time, before deployment. It serves the ready page when users visit the website.
 
-The browser receives the HTML and displays the product details.
+But there is a problem. If the product price changes, the page may still show the old price.
 
-This can help users see the content sooner.
+To solve this problem, Next.js provides ISR, which means Incremental Static Regeneration.
 
-### Q8. What is SSG (Static Site Generation.) in Next.js?
+With ISR, Next.js serves a ready-made page and updates it after a set time.
 
-Suppose we have an e-commerce website.
+This way, we don't need to create the page for every request, and users can get updated product data.
 
-Inside that website, we have an `/about` page.
+### Q10 What is Dynamic Routing in Next.js?
 
-This page contains company history, company details, and contact information.
+Suppose we have an e-commerce website that shows 1,000 products.
 
-This page content is the same for all users.
+How do we manage these 1,000 products on our website?
 
-Then why do we need to generate HTML again for every request?
+Do we create 1,000 different page files?
 
-Next.js provides SSG to solve this problem.
+No. Next.js provides Dynamic Routing to solve this problem.
 
-SSG means Static Site Generation.
+We create one page using a dynamic route segment like `[id]`.
 
-SSG generates HTML at build time and reuses that HTML when users request the page.
+This ID comes from the URL.
 
-Next.js stores the generated HTML in the build output.
+We use this ID to find the correct product and show its details.
 
-Build time means the time when Next.js builds our application before deployment.
+This way, one page can show different product details based on the ID.
