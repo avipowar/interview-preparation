@@ -31,3 +31,13 @@ We also have a UserProfile component that fetches user data from the database, s
 We can render both components inside a Server Component parent and pass UserProfile as children to Navbar.
 
 This way, we can show Server Component content inside a Client Component without directly importing it.
+
+# Q3. Can we use useState inside a Server Component?
+
+No, we cannot use `useState` inside a Server Component.
+
+This is because Server Components do not support state or event handling.
+
+`useState` needs Client Component features to store and update values when users interact with the UI.
+
+So, we use a Client Component when we need `useState`.
