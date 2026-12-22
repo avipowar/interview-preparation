@@ -41,3 +41,17 @@ This is because Server Components do not support state or event handling.
 `useState` needs Client Component features to store and update values when users interact with the UI.
 
 So, we use a Client Component when we need `useState`.
+
+# Q4. Can we fetch data inside a Client Component?
+
+Yes, a Client Component can fetch data from an API.
+
+For example, suppose we have a website with a button inside a Client Component.
+
+When the user clicks the button, we handle the click event and call a function.
+
+That function uses `fetch()` to get data from an API.
+
+We store the returned data in a state variable using `useState`.
+
+When the state changes, React re-renders the UI and displays the updated data.
