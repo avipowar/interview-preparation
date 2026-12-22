@@ -55,3 +55,96 @@ That function uses `fetch()` to get data from an API.
 We store the returned data in a state variable using `useState`.
 
 When the state changes, React re-renders the UI and displays the updated data.
+
+
+# Q5. How do you decide whether to use a Server Component or a Client Component?
+
+We decide based on the requirements of our component.
+
+For example, suppose we have an e-commerce website.
+
+We need to fetch product details from the database. For this, we use a Server Component.
+
+We also have an Add to Cart button that needs user interaction and event handling. For this, we use a Client Component.
+
+We use the `"use client"` directive at the top of the file to mark a Client Component.
+
+In Next.js, components are Server Components by default.
+
+This way, we can use Server Components for data fetching and Client Components for user interaction.
+
+---
+
+## Different Ways to Handle Routing in Next.js
+
+Next.js provides two routing systems:
+
+### 1. App Router
+
+- Uses the `app` folder.
+- Uses `page.tsx` to create pages.
+- Supports nested layouts.
+- Server Components are used by default.
+
+Example:
+
+```text
+app/
+ ├── page.tsx
+ ├── about/
+ │    └── page.tsx
+ └── products/
+      └── page.tsx
+```
+
+### 2. Pages Router
+
+- Uses the `pages` folder.
+- Uses `index.tsx` and other files to create pages.
+- Uses `_app.tsx` for shared app-level layouts and setup.
+
+Example:
+
+```text
+pages/
+ ├── index.tsx
+ ├── about.tsx
+ └── products.tsx
+```
+
+### Navigation Between Pages
+
+We can navigate between pages using two common options.
+
+**1. Link component**
+
+We use `Link` to navigate between pages.
+
+```tsx
+import Link from "next/link";
+
+<Link href="/about">About</Link>;
+```
+
+**2. useRouter hook**
+
+We use `useRouter` when we want to navigate through code, such as after a button click or login.
+
+```tsx
+"use client";
+
+import { useRouter } from "next/navigation";
+
+export default function Home() {
+  const router = useRouter();
+
+  return (
+    <button onClick={() => router.push("/dashboard")}>Go to Dashboard</button>
+  );
+}
+```
+
+**Remember:**
+
+- App Router and Pages Router are routing systems.
+- `Link` and `useRouter` help us navigate between pages.
