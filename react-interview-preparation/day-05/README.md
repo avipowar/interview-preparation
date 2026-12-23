@@ -25,3 +25,32 @@ We don't need to upload it because npm can install all the required packages aga
 When someone downloads our project and runs `npm install`, npm checks the `package.json` and `package-lock.json` files.
 
 Then, it downloads the required packages and creates the `node_modules` folder again.
+
+# Q12 What is a Bundler?
+
+When we build an application, we have many files like JavaScript, CSS, images, and other files.
+
+The browser needs these files to run our application.
+
+Managing these files can be difficult. So, we use a bundler.
+
+A bundler processes our project files and creates optimized output files that the browser can use.
+
+Examples of bundlers are Webpack, Parcel, and Turbopack.
+
+# Q13 What is the dist folder?
+
+When we run the build command, the bundler processes our project files and creates a production build.
+
+For example, Parcel creates a `dist` folder by default.
+
+The `dist` folder contains the processed files, such as:
+
+- JavaScript files
+- CSS files
+- Images
+- HTML files
+
+These files are ready to be served to users.
+
+**Remember:** A bundler processes our files, and the build command creates the production output.
