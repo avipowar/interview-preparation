@@ -54,3 +54,19 @@ The `dist` folder contains the processed files, such as:
 These files are ready to be served to users.
 
 **Remember:** A bundler processes our files, and the build command creates the production output.
+
+## What is Browserslist?
+
+Suppose we build a website using modern JavaScript and CSS.
+
+Different users may open our website in different browsers, like Chrome, Firefox, and Safari.
+
+But some older browsers may not support the latest features.
+
+To handle this, we use Browserslist.
+
+It helps us define which browsers our website should support.
+
+Build tools use this information to prepare our code for the selected browsers.
+
+This helps our website work across different browsers.
