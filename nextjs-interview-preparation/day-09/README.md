@@ -34,3 +34,23 @@ With ISR, Next.js generates a static page and can update it using two methods:
 2. On-demand revalidation: We manually trigger revalidation when data changes.
 
 This way, we can serve static pages and keep the data updated.
+
+# Q7. When should we use SSR instead of SSG?
+
+Suppose we have an e-commerce website with a My Orders page.
+
+User A can see their own orders.
+
+User B can see their own orders.
+
+User C can see their own orders.
+
+We cannot use SSG here because every user has different order details.
+
+SSG generates a static page at build time, which can be served to all users.
+
+So, we use SSR in this situation.
+
+With SSR, the server identifies the logged-in user, fetches their order details and generates the page for that request.
+
+This way, every user can see their own order details.
