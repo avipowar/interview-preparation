@@ -55,7 +55,7 @@ These files are ready to be served to users.
 
 **Remember:** A bundler processes our files, and the build command creates the production output.
 
-## What is Browserslist?
+# Q14 What is Browserslist?
 
 Suppose we build a website using modern JavaScript and CSS.
 
@@ -70,3 +70,25 @@ It helps us define which browsers our website should support.
 Build tools use this information to prepare our code for the selected browsers.
 
 This helps our website work across different browsers.
+
+# Q15 What are Transitive Dependencies?
+
+Suppose we install React in our project.
+
+React may need some other packages to work.
+
+Npm automatically installs those packages for us.
+
+These packages are called transitive dependencies because they are needed by the packages we install directly.
+
+In simple words, when one package needs another package, that package is called a transitive dependency.
+
+# Q16 What is Tree Shaking?
+
+Suppose we have one file with three functions, but we use only one function in our project.
+
+The other two functions are not needed.
+
+Tree Shaking removes unused code from the final build.
+
+This reduces the bundle size and can help our website load faster.
