@@ -6,7 +6,7 @@ function x() {
   var a = 100;
   return y;
   //   y();
-}xx
+}
 
 var z = x();
 console.log(z);
